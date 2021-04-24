@@ -3,9 +3,12 @@ ROS2 FOXY tutorial
 ****Invironment Setup
 $ source /opt/ros/foxy/setup.bash
 
+****Create Python
+ros2 pkg create pipeline_py --build-type ament_python --dependencies rclpp
+
 
 ****Create C++ package
-$ ~/ros2_ws/src$ ros2 pkg create my_cpp_pkg --build-type ament_cmake –dependencies rclpp
+$ ~/ros2_ws/src$ ros2 pkg create my_cpp_pkg --build-type ament_cmake --dependencies rclpp
 
 ****Only CPP package
 $ colcon build –packages-select my_cpp_pkg
