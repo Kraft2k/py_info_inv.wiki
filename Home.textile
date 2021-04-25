@@ -22,6 +22,9 @@ $ source /opt/ros/foxy/setup.bash
 ****Run Python node
 ~ros2_ws/src/my_py_pkg/my_py_pkg$ ./my_py_node.py
 
+colcon build --packages-select my_py_pkg --symlink-install
+source ~/.bashrc
+
 
 &&&&&
 $ cat  ~/.bashrc
