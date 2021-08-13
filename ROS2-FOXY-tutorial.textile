@@ -9,6 +9,9 @@ $ source /opt/ros/foxy/setup.bash
 ****Create C++ package
 ~/ros2_ws/src$ ros2 pkg create my_cpp_pkg --build-type ament_cmake --dependencies rclpp
 
+****Create new package
+~/ros2_ws/src$ ros2 pkg create my_new_pkg 
+
 ****Colcon Only CPP package
 ~/ros2_ws$ colcon build –packages-select my_cpp_pkg
 
