@@ -1,10 +1,16 @@
 $ sudo apt-get install pi-bluetooth
 
+***
+
 Install BlueZ
 $ sudo apt-get -y install bluetooth bluez bluez-tools rfkill
 
+***
+
 $ systemctl is-enabled bluetooth.service 
 enabled
+
+***
 
 $ systemctl status bluetooth.service
 
@@ -30,9 +36,14 @@ Nov 30 21:07:52 myfed.example.net bluetoothd[1638]: Endpoint registered: sender=
 Nov 30 21:07:52 myfed.example.net bluetoothd[1638]: Endpoint registered: sender=:1.77 path=/MediaEndpoint/A2DPSource/sbc
 
 $ rfkill 
+
 ID TYPE      DEVICE               SOFT          HARD
 0 bluetooth tpacpi_bluetooth_sw   blocked       unblocked
 1 wlan      phy0                  unblocked     unblocked
+
+
+***
+
 
 If it is locked, unlock it with the command shown below 
 
