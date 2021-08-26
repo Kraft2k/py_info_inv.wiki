@@ -43,11 +43,16 @@ Nov 30 17:14:12 myfed.example.net bluetoothd[1638]: Bluetooth management interfa
 Nov 30 21:07:52 myfed.example.net bluetoothd[1638]: Endpoint registered: sender=:1.77 path=/MediaEndpoint/A2DPSink/sbc
 Nov 30 21:07:52 myfed.example.net bluetoothd[1638]: Endpoint registered: sender=:1.77 path=/MediaEndpoint/A2DPSource/sbc
 
+***
+
 $ rfkill 
 
 ID TYPE      DEVICE               SOFT          HARD
+
 0 bluetooth tpacpi_bluetooth_sw   blocked       unblocked
+
 1 wlan      phy0                  unblocked     unblocked
+
 
 
 ***
