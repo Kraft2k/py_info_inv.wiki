@@ -15,8 +15,7 @@ enabled
 
 $ systemctl status bluetooth.service
 
-
-● bluetooth.service - Bluetooth service
+ bluetooth.service - Bluetooth service
 
    Loaded: loaded (/usr/lib/systemd/system/bluetooth.service; enabled; vendor preset: enabled)
 
