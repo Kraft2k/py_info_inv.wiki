@@ -47,11 +47,11 @@ Nov 30 21:07:52 myfed.example.net bluetoothd[1638]: Endpoint registered: sender=
 
 $ rfkill 
 
-ID TYPE      DEVICE               SOFT          HARD
+ID TYPE         DEVICE                SOFT          HARD
 
-0 bluetooth tpacpi_bluetooth_sw   blocked       unblocked
+0 bluetooth   tpacpi_bluetooth_sw   blocked       unblocked
 
-1 wlan      phy0                  unblocked     unblocked
+1 wlan        phy0                  unblocked     unblocked
 
 
 
