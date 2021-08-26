@@ -3,6 +3,7 @@ $ sudo apt-get install pi-bluetooth
 ***
 
 Install BlueZ
+
 $ sudo apt-get -y install bluetooth bluez bluez-tools rfkill
 
 ***
@@ -14,17 +15,25 @@ enabled
 
 $ systemctl status bluetooth.service
 
-***
 
 ● bluetooth.service - Bluetooth service
+
    Loaded: loaded (/usr/lib/systemd/system/bluetooth.service; enabled; vendor preset: enabled)
+
    Active: active (running) since Sat 2019-11-30 17:14:12 EAT; 3h 55min ago
+
      Docs: man:bluetoothd(8)
+
  Main PID: 1638 (bluetoothd)
+
     Tasks: 1 (limit: 18590)
+
    Memory: 2.3M
+
       CPU: 47ms
+
    CGroup: /system.slice/bluetooth.service
+
            └─1638 /usr/libexec/bluetooth/bluetoothd
 
 Nov 30 17:14:12 myfed.example.net systemd[1]: Starting Bluetooth service...
