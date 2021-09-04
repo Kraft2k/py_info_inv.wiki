@@ -65,10 +65,12 @@ Controller 20:79:18:5E:4B:64 (public)
 
 $ bluetoothctl
 
+
 Agent registered
 
 
 [bluetooth]# agent KeyboardOnly
+
 Agent is already registered
 
 
@@ -77,6 +79,7 @@ Default agent request successful
 
 
 [bluetooth]# power on
+
 Changing power on succeeded
 
 [bluetooth]# scan on
