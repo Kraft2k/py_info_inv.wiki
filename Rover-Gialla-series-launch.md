@@ -12,4 +12,5 @@ source .bashrc
 ros2 run ros2_camera_publish image_subscriber
 
 ros2 run sensors distance_publisher
+
 ros2 run sensors distance_subscriber
