@@ -1,0 +1,1 @@
+ros2 launch realsense2_camera rs_launch.py initial_reset:=true depth_fps:=15.0 color_fps:=15.0
