@@ -1,4 +1,4 @@
-2. Set Up Catkin workspace
+## # Set Up Catkin workspace
 
 We use catkin build instead of catkin_make. Please install the following:
 
