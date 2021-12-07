@@ -1,4 +1,4 @@
-## # Set Up Catkin workspace
+## Set Up Catkin workspace
 
 We use catkin build instead of catkin_make. Please install the following:
 
@@ -6,7 +6,7 @@ sudo apt-get install python3-wstool python3-rosinstall-generator python3-catkin-
 
 pip3 install osrf-pycommon
 
-# Then, initialize the catkin workspace:
+### Then, initialize the catkin workspace:
 
 mkdir -p ~/catkin_ws/src
 
