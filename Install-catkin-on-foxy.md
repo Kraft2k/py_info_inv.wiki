@@ -14,9 +14,9 @@ cd ~/catkin_ws
 
 catkin init
 
-### Dependencies installation
+# Dependencies installation
 
-Install mavros and mavlink from source:
+### Install mavros and mavlink from source:
 
 cd ~/catkin_ws
 
