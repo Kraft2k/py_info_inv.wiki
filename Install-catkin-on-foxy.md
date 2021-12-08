@@ -6,7 +6,7 @@ sudo apt-get install python3-wstool python3-rosinstall-generator python3-catkin-
 
 pip3 install osrf-pycommon
 
-##Then, initialize the catkin workspace:
+### Then, initialize the catkin workspace:
 
 mkdir -p ~/catkin_ws/src
 
@@ -14,7 +14,7 @@ cd ~/catkin_ws
 
 catkin init
 
-# Dependencies installation
+### Dependencies installation
 
 Install mavros and mavlink from source:
 
