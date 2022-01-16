@@ -92,9 +92,9 @@ Discovery started
 
 Press SHARE + PS4 button on your controller. If pairing fails, you want to try in again, it should eventually connect.
 
-NEW PS4
+NEW PS4, last  1078
 connect 67:EF:5B:3B:9E:96
 
-NEW PS4
+NEW PS4, last 1268
 connect A0:5A:5C:B3:3A:75
 
