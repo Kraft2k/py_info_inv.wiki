@@ -1,10 +1,10 @@
-$ sudo apt-get install pi-bluetooth
+$ sudo apt install pi-bluetooth
 
 ***
 
 Install BlueZ
 
-$ sudo apt-get -y install bluetooth bluez bluez-tools rfkill
+$ sudo apt -y install bluetooth bluez bluez-tools rfkill
 
 ***
 
