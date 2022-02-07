@@ -1,1 +1,1 @@
-pip3 install git+https://github.com/LiamBindle/PyVESC
+sudo pip3 install git+https://github.com/LiamBindle/PyVESC
