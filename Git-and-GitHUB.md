@@ -1,3 +1,3 @@
 # Cloning without a root folder
 
-git "repositry" ./
+git clone "repository" ./
