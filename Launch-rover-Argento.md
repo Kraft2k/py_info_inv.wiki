@@ -1,11 +1,17 @@
-new raspberry pi 2G
+Raspberry PI 4 Model B (2G)
+
 wifis: iPhone
 
 ip: 172.20.10.10
 
 
 
+Raspberry PI 4 Model B (8G)
 
-iPhone
+wifis: iPhone
 
 ip 172.20.10.8
+
+ros2 run sensors distance_publisher
+
+ros2 run hardware_control hold_distance
