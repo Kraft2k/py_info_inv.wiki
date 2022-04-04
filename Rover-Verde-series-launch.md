@@ -1,4 +1,13 @@
-# ros2/teleop_twist_joy
+Raspberry PI 4 Model B (2G)
+
+wifis: iPhone
+
+ip: 172.20.10.10
+
+
+
+
+ros2/teleop_twist_joy
 
 The purpose of this package is to provide a generic facility for tele-operating Twist-based ROS2 robots with a standard joystick. It converts joy messages to velocity commands.
 
