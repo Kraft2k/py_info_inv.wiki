@@ -17,7 +17,7 @@ MPC:	Model predictive control (see [2])
 
 Odometry:	Tracking the rotation of the wheels. In our case this is done by tracking the rotation of the motor
 
-PCB:	Printed circuit board
+PCB:	Printed circuit board.  A printed circuit board  is a laminated sandwich structure of conductive and insulating layers.
 
 PMSM:	Permanent magnet synchronous motor. A three-phase motor without brushes, often referred to as BLDC motor
 
