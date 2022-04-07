@@ -1,0 +1,1 @@
+sudo apt install build-essential qtcreator qt5-default qtquickcontrols2-5-dev qtdeclarative5-dev libqt5serialport5-dev
