@@ -5,10 +5,15 @@ wifis: iPhone
 
 ip 172.20.10.8
 
+Demo mode 
+
+
 ros2 run sensors distance_publisher
 
 ros2 run hardware_control hold_distance
 
+
+ros2 run hardware_control front_warning_lights
 
 4WD шасси беспилотного минировера под управлением микрокомпьютера Rappberry PI 4 Model B (4 GB) на операционной системой Ubuntu 20.04 и ROS2 FOXY. Открытая архитектура и открытый исходный код.
 
