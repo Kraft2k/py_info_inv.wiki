@@ -11,6 +11,9 @@ LiPo аккумулятор 4S, 5200 mA, время автономной раб�
 
 
 
+
+
+
 ssh ubuntu@192.168.0.108(109)
 
 source .bashrc
@@ -39,5 +42,9 @@ ros2 run sensors distance_publisher
 ros2 run hardware_control hold_distance
 
 ros2 launch teleop_twist_joy teleop-launch.py joy_config:='ps4' joy_dev:='dev/input/js0'
+
+****
+
+PS4, last 4-digits 1078 connect 67:EF:5B:3B:9E:96
 
 
