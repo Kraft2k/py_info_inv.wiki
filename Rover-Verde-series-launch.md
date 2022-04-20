@@ -2,7 +2,7 @@ Raspberry PI 4 Model B (2G)
 
 wifis: iPhone
 
-ip: 172.20.10.10
+ssh ubuntu@172.20.10.10
 
 
 
