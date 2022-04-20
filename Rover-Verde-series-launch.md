@@ -16,3 +16,11 @@ This node provides no rate limiting or autorepeat functionality. It is expected 
 
 
 sudo apt install ros-foxy-teleop-twist-joy
+
+
+Connect joystick PS4
+
+PS4, last 4-digits 1268 connect A0:5A:5C:B3:3A:75
+
+Run 
+~$ python3 VerdeController.py 
