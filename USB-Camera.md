@@ -1,0 +1,14 @@
+
+Quickstart
+
+sudo apt get install ros-foxy-usb-cam
+
+Path to parameters file: params.yaml
+/opt/ros/foxy/share/usb_cam/config
+
+
+Launch with params.yaml
+
+ros2 launch usb_cam demo_launch.py
+
+
