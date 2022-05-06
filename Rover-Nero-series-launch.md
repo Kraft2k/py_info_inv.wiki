@@ -40,6 +40,11 @@ LiPo аккумулятор 4S, 5300 mA, время автономной раб�
 
 --------------------------------------------------------------
 
+ssh ubuntu@192.168.0.137
+
+
+
+
 Turn on Warning Lights
 
 ros2 run hardware_control warning_lights_control
