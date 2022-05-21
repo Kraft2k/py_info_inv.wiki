@@ -98,6 +98,9 @@ connect 67:EF:5B:3B:9E:96
 PS4, last 4-digits 1268
 connect A0:5A:5C:B3:3A:75
 
+PS4, last 4-digits 9866
+connect 90:E9:D2:3B:C6:AF
+
 PS4, with stick
 connect 84:17:66:E9:AC:CD
 
