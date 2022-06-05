@@ -70,7 +70,7 @@ systemctl status wg-quick@wg0.service
 
 Создаём ключи клиента:
 
-wg genkey | tee /etc/wireguard/goloburdin_privatekey | wg pubkey | tee /etc/wireguard/goloburdin_publickey
+wg genkey | tee /etc/wireguard/iphone_gleb_privatekey | wg pubkey | tee /etc/wireguard/iphone_gleb_publickey
 
 
 Добавляем в конфиг сервера клиента:
@@ -80,12 +80,12 @@ vim /etc/wireguard/wg0.conf
 
 [Peer]
 
-PublicKey = <goloburdin_publickey>
+PublicKey = <iphone_gleb_publickey>
 
 AllowedIPs = [10.0.0.2/32](http://10.0.0.2/32)
 
 
-Вместо <goloburdin_publickey>  — заменяем на содержимое файла /etc/wireguard/goloburdin_publickey
+Вместо <iphone_gleb_publickey>  — заменяем на содержимое файла /etc/wireguard/iphone_gleb_publickey
 
 
 Перезагружаем systemd сервис с wireguard:
@@ -98,7 +98,7 @@ systemctl status wg-quick@wg0
 На локальной машине (например, на ноутбуке) создаём текстовый файл с конфигом клиента:
 
 
-vim goloburdin_wb.conf
+vim iphone_gleb_wg.conf
 
 
 [Interface]
