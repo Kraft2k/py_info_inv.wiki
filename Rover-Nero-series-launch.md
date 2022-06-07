@@ -42,7 +42,7 @@ LiPo аккумулятор 4S, 5300 mA, время автономной раб�
 
 ssh ubuntu@192.168.0.137 in Tele2
 
-ssh ubuntu@10.10.0.6 in MontePulciano
+ssh ubuntu@10.0.0.6 in MontePulciano
 
 PS4, last 4-digits 9866 connect 90:E9:D2:3B:C6:AF
 
