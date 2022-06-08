@@ -14,7 +14,8 @@ LiPo аккумулятор 4S, 5200 mA, время автономной раб�
 
 
 
-ssh ubuntu@192.168.0.108(109)
+ssh ubuntu@192.168.0.108(109) Tele2
+ssh ubuntu@10.0.0.8 Montepulciano
 
 source .bashrc
 
