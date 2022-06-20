@@ -34,7 +34,7 @@ arm-none-eabi-gcc --version
 arm-none-eabi-g++ --version
 
 arm-none-eabi-gdb --version
-c
+
 arm-none-eabi-size --version
 
 
