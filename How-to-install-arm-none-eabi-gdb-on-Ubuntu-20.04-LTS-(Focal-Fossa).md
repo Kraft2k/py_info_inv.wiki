@@ -1,34 +1,40 @@
-Download latest version (Linux x86_64 Tarball)
-
-https://developer.arm.com/downloads/-/gnu-rm
 
 Remove arm-none-eabi-gcc from your system:
 
 sudo apt remove gcc-arm-none-eabi
 
-Download latest version (Linux x86_64 Tarball) [from their website](https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm/downloads), check its MD5. Unpack it into some directory. I used /usr/share/ :
+Download latest version (Linux x86_64 Tarball) [from their website](https://developer.arm.com/tools-and-software/open-source-software/developer-tools/gnu-toolchain/gnu-rm/downloads), 
 
 sudo tar xjf gcc-arm-none-eabi-your-version.bz2 -C /usr/share/
 
 Create links so that binaries are accessible system-wide:
 
-sudo ln -s /usr/share/gcc-arm-none-eabi-your-version/bin/arm-none-eabi-gcc /usr/bin/arm-none-eabi-gcc 
+sudo ln -s /usr/share/gcc-arm-none-eabi-your-version/bin/arm-none-eabi-gcc /usr/bin/arm-none-eabi-gcc
+ 
 sudo ln -s /usr/share/gcc-arm-none-eabi-your-version/bin/arm-none-eabi-g++ /usr/bin/arm-none-eabi-g++
+
 sudo ln -s /usr/share/gcc-arm-none-eabi-your-version/bin/arm-none-eabi-gdb /usr/bin/arm-none-eabi-gdb
+
 sudo ln -s /usr/share/gcc-arm-none-eabi-your-version/bin/arm-none-eabi-size /usr/bin/arm-none-eabi-size
+
 sudo ln -s /usr/share/gcc-arm-none-eabi-your-version/bin/arm-none-eabi-objcopy /usr/bin/arm-none-eabi-objcopy
 
 Install dependencies. ARM's "full installation instructions" listed in readme.txt won't tell you what dependencies are - you have to figure it out by trial and error. In my system I had to manually create symbolic links to force it to work:
 
 sudo apt install libncurses-dev
+
 sudo ln -s /usr/lib/x86_64-linux-gnu/libncurses.so.6 /usr/lib/x86_64-linux-gnu/libncurses.so.5
+
 sudo ln -s /usr/lib/x86_64-linux-gnu/libtinfo.so.6 /usr/lib/x86_64-linux-gnu/libtinfo.so.5
 
 Check if it works:
 
 arm-none-eabi-gcc --version
+
 arm-none-eabi-g++ --version
+
 arm-none-eabi-gdb --version
+c
 arm-none-eabi-size --version
 
 
