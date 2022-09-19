@@ -7,3 +7,5 @@ sudo apt install libnewt0.52 whiptail parted triggerhappy lua5.1 alsa-utils -y
 sudo apt install -fy
 
 sudo dpkg -i /tmp/raspi-config_20200601_all.deb
+
+sudo raspi-config
