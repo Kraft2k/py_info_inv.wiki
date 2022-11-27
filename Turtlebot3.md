@@ -1,6 +1,6 @@
 $ lsb_release -a
 
-$ ptintenv ROS_DISTRO
+$ printenv ROS_DISTRO
 
 $ gazebo -vesrsion
 
