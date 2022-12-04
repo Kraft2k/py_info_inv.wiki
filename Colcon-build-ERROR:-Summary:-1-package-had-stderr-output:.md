@@ -1,3 +1,7 @@
+
+pip3 list | grep setuptools
+
+
 Downgrade setuptools to version 58.2.0
 
 
