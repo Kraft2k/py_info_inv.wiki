@@ -29,6 +29,10 @@ source .bashrc
 
 ros2 run ros2_camera_publish image_subscriber
 
+
+
+View camera image in file :imagefromRoverRadik.png on home directory on desktop
+
 On Rover:
 
 *****
