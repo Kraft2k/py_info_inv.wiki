@@ -1,0 +1,1 @@
+Here is knowledge gained while using Ubuntu (20.04, 22.04), ROS2( Foxy, Humble) and Raspberry PI
