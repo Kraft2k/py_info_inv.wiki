@@ -1,7 +1,8 @@
 
 Quickstart
 
-sudo apt get install ros-foxy-usb-cam
+sudo apt install ros-foxy-usb-cam
+sudo apt install ros-humble-usb-cam
 
 Path to parameters file: params.yaml
 /opt/ros/foxy/share/usb_cam/config
