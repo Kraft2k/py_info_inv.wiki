@@ -15,6 +15,15 @@ $ source /opt/ros/foxy/setup.bash
 ****Colcon Only CPP package
 ~/ros2_ws$ colcon build –packages-select my_cpp_pkg
 
+
+
+Build selected packages including their dependencies
+
+
+$ colcon build --packages-up-to <name-of-pkg>
+
+
+
 ****Create new Python node
 ~ros2_ws/src/my_py_pkg/my_py_pkg$ touch my_py_node.py
 
