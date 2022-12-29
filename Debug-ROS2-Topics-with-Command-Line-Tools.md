@@ -8,3 +8,9 @@ Publisher count: 1
 
 Subscription count: 0
 ______________________________________________
+
+
+ros2 topic echo /ubx_nav_hp_pos_ecef
+
+
+ros2 interface show ublox_ubx_msgs/msg/UBXNavHPPosECEF
