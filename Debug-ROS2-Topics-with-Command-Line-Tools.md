@@ -18,3 +18,6 @@ ros2 interface show ublox_ubx_msgs/msg/UBXNavHPPosECEF
 List all available interface
 
 ros2 interface list
+
+ros2 interface package zuuu_interfaces
+
