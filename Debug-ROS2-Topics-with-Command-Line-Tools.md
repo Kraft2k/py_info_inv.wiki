@@ -14,3 +14,7 @@ ros2 topic echo /ubx_nav_hp_pos_ecef
 
 
 ros2 interface show ublox_ubx_msgs/msg/UBXNavHPPosECEF
+
+List all available interface
+
+ros2 interface list
