@@ -23,13 +23,8 @@ $ source /opt/ros/foxy/setup.bash
 
 ~/ros2_ws$ colcon build --packages-up-to [PKG_NAME ...]
 
-**** If ERROR failed to create symbolic link '......' because existing path cannot be removed: Is a directory
-
+****If ERROR failed to create symbolic link '......' because existing path cannot be removed: Is a directory
 ~/ros2_ws$ colcon build --packages-select [PKG_NAME ...] --cmake-clean-cache
-
-
-
-
 
 ****Create new Python node
 ~ros2_ws/src/my_py_pkg/my_py_pkg$ touch my_py_node.py
