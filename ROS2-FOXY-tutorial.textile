@@ -13,15 +13,21 @@ $ source /opt/ros/foxy/setup.bash
 ****Create new package
 ~/ros2_ws/src$ ros2 pkg create my_new_pkg 
 
-****Colcon Only CPP package
-~/ros2_ws$ colcon build –packages-select my_cpp_pkg
+****Colcon Only [PKG_NAME ..]
+
+~/ros2_ws$ colcon build –packages-select [PKG_NAME ...]
 
 
+****Build selected packages including their dependencies
 
-Build selected packages including their dependencies
+
+~/ros2_ws$ colcon build --packages-up-to [PKG_NAME ...]
+
+**** If ERROR failed to create symbolic link '......' because existing path cannot be removed: Is a directory
+
+~/ros2_ws$ colcon build --packages-select [PKG_NAME ...] --cmake-clean-cache
 
 
-$ colcon build --packages-up-to <name-of-pkg>
 
 
 
