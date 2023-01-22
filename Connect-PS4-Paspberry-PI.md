@@ -75,6 +75,7 @@ Agent is already registered
 
 
 [bluetooth]# default-agent
+
 Default agent request successful
 
 
