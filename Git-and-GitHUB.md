@@ -17,3 +17,5 @@ Agent pid 59566
 ### Add your SSH private key to the ssh-agent.
 
 ssh-add ~/.ssh/id_rsa
+
+## Adding a new SSH key to your GitHub account.
