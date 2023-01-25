@@ -3,12 +3,15 @@
 git clone "repository" ./
 
 
-### Generating a new SSH key
+## Generating a new SSH key
 
 ssh-keygen -t rsa -b 4096 -C "your_email@gmail.com"
 
-### Adding your SSH key to the ssh-agent
+## Adding your SSH key to the ssh-agent
+### Start the ssh-agent in the background.
 
 eval "$(ssh-agent -s)"
 
- > Agent pid 59566
+Agent pid 59566
+
+ 
