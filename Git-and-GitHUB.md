@@ -11,4 +11,4 @@ ssh-keygen -t rsa -b 4096 -C "your_email@gmail.com"
 
 eval "$(ssh-agent -s)"
 
-> Agent pid 59566
+ > Agent pid 59566
