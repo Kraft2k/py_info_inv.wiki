@@ -24,3 +24,4 @@ ssh-add ~/.ssh/id_rsa
 
 cat ~/.ssh/id_rsa.pub
 
+### Paste your key into the "Key" field in # New SSH key
