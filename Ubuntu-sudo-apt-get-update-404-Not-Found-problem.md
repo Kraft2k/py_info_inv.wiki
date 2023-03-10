@@ -2,7 +2,7 @@
 
 Most of the repositories and PPAs in your sources.list are no longer available and are throwing errors. I'd recommend restoring the default repositories.
 
-    First, restore the default repositories using these commands:
+   ###  First, restore the default repositories using these commands:
 
     mkdir ~/solution
     cd ~/solution/
@@ -29,11 +29,11 @@ Most of the repositories and PPAs in your sources.list are no longer available a
     sudo rm /etc/apt/sources.list
     sudo cp ~/solution/sources.list /etc/apt/sources.list
 
-    Remove all the PPAs in your system:
+   ###  Remove all the PPAs in your system:
 
     sudo mv /etc/apt/sources.list.d/* ~/solution
 
-    Update the repositories:
+   ###  Update the repositories:
 
     sudo apt update
 
