@@ -15,7 +15,7 @@ Launch with params.yaml
 
 ros2 launch usb_cam demo_launch.py
 
-Run IMAGE VIEWER on Desctop
+Run IMAGE VIEWER on Desktop
 
 ros2 run usb_cam show_image.py
 
