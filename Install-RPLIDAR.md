@@ -16,3 +16,12 @@ ros2 launch rplidar_ros view_rplidar.launch.py
 
 ros2 run rplidar_ros rplidar_composition --ros-args -p serial_port:=/dev/ttyUSB0 -p frame_id:=laser_frame -p angle_compensate:=true -p scan_mode:=Standard
 
+### Call service /stop_motor
+
+ros2 service call /stop_motor std_srvs/srv/Empty {}
+
+### Call service /start_motor
+
+ros2 service call /start_motor std_srvs/srv/Empty {}
+
+
