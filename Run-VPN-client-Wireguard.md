@@ -1,3 +1,6 @@
+UDbyFzG5SQuY86vzm/13V9E+ncD2zAbB2CrpAaQgkkI=
+
+
 Обновляем сервер:
 
 apt update && apt upgrade -y
