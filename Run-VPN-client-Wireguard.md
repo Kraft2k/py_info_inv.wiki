@@ -109,7 +109,7 @@ vim iphone_gleb_wg.conf
 
 [Interface]
 
-PrivateKey = <CLIENT-PRIVATE-KEY>
+PrivateKey = aPzYoPDhb9Vp+WZ+lXXASnDZ5wtxPGN/8SJ24mgnaEs=
 
 Address = [10.0.0.2/32](http://10.0.0.2/32)
 
@@ -118,7 +118,7 @@ DNS = 8.8.8.8
 
 [Peer]
 
-PublicKey = <SERVER-PUBKEY>
+PublicKey = ZInoBriHPl9H175BiNt7lPzJ7TA5bKWLqpa89eHzGQU=
 
 Endpoint = <SERVER-IP>:51830
 
