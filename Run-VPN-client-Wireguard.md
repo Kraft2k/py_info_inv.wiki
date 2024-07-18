@@ -109,9 +109,9 @@ vim iphone_gleb_wg.conf
 
 [Interface]
 
-PrivateKey = aPzYoPDhb9Vp+WZ+lXXASnDZ5wtxPGN/8SJ24mgnaEs=
+PrivateKey = OGQGxmkhePwige/a7mjL0qtwNB0cy985u6DwwTqE3HE=
 
-Address = [10.0.0.2/32](http://10.0.0.2/32)
+Address = [10.0.0.3/32](http://10.0.0.2/32)
 
 DNS = 8.8.8.8
 
