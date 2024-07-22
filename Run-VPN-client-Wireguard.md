@@ -1,27 +1,5 @@
 
 
-[Interface]
-PrivateKey = cIvr+5FCnfY1k7rUCJcbKKBwkz4ZCI3qF9XF12OrPlc=
-Address = [10.0.0.4/32](http://10.0.0.2/32)
-DNS = 8.8.8.8
-[Peer]
-PublicKey = ZInoBriHPl9H175BiNt7lPzJ7TA5bKWLqpa89eHzGQU=
-Endpoint =  77.238.235.177:51830
-AllowedIPs = [0.0.0.0/0](http://0.0.0.0/0)
-PersistentKeepalive = 20
-
-
-
-
-
-
-
-UDbyFzG5SQuY86vzm/13V9E+ncD2zAbB2CrpAaQgkkI=
-
-public 
-Hh1FzqkkyHRS6TdiL6HDVHk+jXO+nkeiklT7d6mNbmI=
-
-
 Обновляем сервер:
 
 apt update && apt upgrade -y
