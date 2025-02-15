@@ -1,0 +1,8 @@
+
+### Install dependencies
+
+sudo apt install libasio-dev
+
+sudo apt install ros-humble-diagnostic-updater
+
+sudo apt install ros-humble-nmea-msgs
