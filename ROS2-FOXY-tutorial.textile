@@ -51,3 +51,7 @@ $ ros2 node info /py_test
 ****Rename a node at Runtime 
 $ ros2 run my_py_pkg py_node  --ros-args –remap __node:=abc
 $ ros2 run my_py_pkg py_node  --ros-args –r __node:=node2
+
+****Run node in namespace 
+$ ros2 run my_package my_node --ros-args -r __ns:=/my_robot
+
