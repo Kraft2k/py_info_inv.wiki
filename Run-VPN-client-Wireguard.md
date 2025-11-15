@@ -82,12 +82,12 @@ vim /etc/wireguard/wg0.conf
 
 [Peer]
 
-PublicKey = <iphone_gleb_publickey>
+PublicKey = <rtk_base01_publickey>
 
 AllowedIPs = [10.0.0.2/32](http://10.0.0.2/32)
 
 
-Вместо <iphone_gleb_publickey>  — заменяем на содержимое файла /etc/wireguard/iphone_gleb_publickey
+Вместо <rtk_base01_publickey>  — заменяем на содержимое файла /etc/wireguard/rtk_base01_publickey
 
 
 Перезагружаем systemd сервис с wireguard:
@@ -100,7 +100,7 @@ systemctl status wg-quick@wg0
 На локальной машине (например, на ноутбуке) создаём текстовый файл с конфигом клиента:
 
 
-vim iphone_gleb_wg.conf
+vim rtk_base01_wg.conf
 
 
 [Interface]
