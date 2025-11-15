@@ -72,7 +72,7 @@ systemctl status wg-quick@wg0.service
 
 Создаём ключи клиента:
 
-wg genkey | tee /etc/wireguard/iphone_gleb_privatekey | wg pubkey | tee /etc/wireguard/iphone_gleb_publickey
+wg genkey | tee /etc/wireguard/rtk_base01_privatekey | wg pubkey | tee /etc/wireguard/rtk_base01_publickey
 
 
 Добавляем в конфиг сервера клиента:
